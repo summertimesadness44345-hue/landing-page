@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>루비 키위 - 자연이 선사하는 붉은 빛의 달콤함</title>
+    <meta name="description" content="한 입 베어무는 순간 퍼지는 깊은 풍미, 루비 키위의 특별함을 만나보세요. 일반 키위보다 더 달콤하고 영양이 풍부한 프리미엄 과일입니다.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">RUBY KIWI</a>
+            <ul class="nav-links">
+                <li><a href="#home">홈페이지</a></li>
+                <li><a href="#product">제품</a></li>
+                <li><a href="#story">스토리</a></li>
+                <li><a href="#contact">문의</a></li>
+            </ul>
+            <a href="en.html" class="lang-switch">EN</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>자연이 빚은<br><span>루비의 달콤함</span></h1>
+                    <p>일반 키위에서는 느낄 수 없는 깊은 단맛과 풍부한 영양. 루비 키위만의 붉은 심장이 전하는 신선한 에너지를 경험하세요.</p>
+                    <a href="#product" class="cta-button">자세히 알아보기</a>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/hero.png" alt="슬라이스된 루비 키위의 단면">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="product">
+        <div class="container">
+            <div class="section-title">
+                <h2>왜 루비 키위인가요?</h2>
+                <p>프리미엄 과일의 새로운 기준, 루비 키위의 3가지 특징</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>신비로운 루비 레드</h3>
+                    <p>중심부의 선명한 붉은색은 강력한 항산화 성분인 안토시아닌이 풍부하다는 증거입니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🍯</div>
+                    <h3>극강의 달콤함</h3>
+                    <p>평균 18~20 브릭스의 높은 당도로, 신맛 없이 부드럽고 진한 달콤함을 자랑합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔋</div>
+                    <h3>비타민 뱅크</h3>
+                    <p>오렌지의 3배, 사과의 10배에 달하는 비타민 C를 함유하여 하루 한 알로 충분합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story" id="story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-image">
+                    <img src="assets/features.png" alt="나무 바구니에 담긴 루비 키위">
+                </div>
+                <div class="story-text">
+                    <h2>자연과 정성이 만난<br>완벽한 결실</h2>
+                    <p>루비 키위는 깨끗한 자연 환경 속에서 세심한 관리와 최적의 일조량을 받고 자라납니다. 한 알 한 알 정성껏 선별하여 당신의 식탁까지 신선함을 그대로 전달합니다.</p>
+                    <p>단순한 과일 그 이상의 가치, 루비 키위로 건강하고 품격 있는 라이프스타일을 완성해보세요.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <h2>파트너십 및 구매 문의</h2>
+                <p>루비 키위와 함께하고 싶은 분들의 연락을 기다립니다.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">성함/업체명</label>
+                        <input type="text" id="name" placeholder="성함을 입력해주세요">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">이메일 주소</label>
+                        <input type="email" id="email" placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">문의 내용</label>
+                        <textarea id="message" rows="5" placeholder="문의하실 내용을 적어주세요"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">문의하기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">RUBY KIWI</div>
+            <p class="copyright">&copy; 2026 Ruby Kiwi Premium. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll reveal effect
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.feature-card, .story-content, .hero-content').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
